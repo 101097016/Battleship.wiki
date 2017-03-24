@@ -24,4 +24,5 @@
 Why: Because they are consistent with the Microsoft's .NET Framework and easy to read.
 
 ### References
+http://www.dofactory.com/reference/csharp-coding-standards
 https://msdn.microsoft.com/en-us/library/ff926074.aspx
