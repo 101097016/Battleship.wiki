@@ -8,13 +8,13 @@ AiOption:
 
 AiPlayer:
 
-AttackResult:
+AttackResult T:
 
 BattleShipsGame:
 
 DeploymentController V:
 
-Direction:
+Direction T:
 
 DiscoveryController V:
 
