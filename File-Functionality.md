@@ -42,7 +42,7 @@ SeaGrid:
 
 SeaGridAdapter:
 
-Ship:
+Ship T:
 
 ShipName T:
 
