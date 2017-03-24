@@ -12,23 +12,23 @@ AttackResult:
 
 BattleShipsGame:
 
-DeploymentController:
+DeploymentController V:
 
 Direction:
 
-DiscoveryController:
+DiscoveryController V:
 
-EndingGameController:
+EndingGameController V:
 
-GameController:
+GameController V:
 
-GameLogic:
+GameLogic V:
 
-GameResources:
+GameResources V:
 
-GameState:
+GameState V:
 
-HighScoreController:
+HighScoreController V:
 
 ISeaGrid:
 
