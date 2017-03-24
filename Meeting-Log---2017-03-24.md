@@ -14,10 +14,10 @@ Denise
 * Research coding standards
 
 Jed
-* Detailing of each code file
+* Detailing of each code file (also Vasin)
 
 Jay
 * Go through files and look through todo, fix, bugs etc
 
 Vasin
-* Finding documentation
+* Finding documentation (also Jed)
