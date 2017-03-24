@@ -7,3 +7,5 @@ Jed, When the player loses the, enemy ships occasionally appear other times they
 Tim, During the ship selection and placement the ships are placed 3 spots below where the mouse clicks.
 
 Michael, Game temporarily hangs when somebody wins.
+
+Denise, splash sound effect kept repeating at one stage when no moves were being made. Still need to look into this to see when this happens.
