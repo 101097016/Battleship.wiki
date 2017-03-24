@@ -1,1 +1,1 @@
-Please use the [\[enhancement\] label](https://github.com/101097016/Battleship/labels/enhancement) on issues.
+Enter Extension ideas (Name, Idea)
