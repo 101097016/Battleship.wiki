@@ -14,7 +14,7 @@ Denise
 * Research coding standards
 
 Jed
-* Detailing of each code file (also Vasin)
+* Detailing of each code file (also Vasin and Tim)
 
 Jay
 * Go through files and look through todo, fix, bugs etc
