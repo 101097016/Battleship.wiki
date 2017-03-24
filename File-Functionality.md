@@ -34,6 +34,22 @@ ISeaGrid:
 
 MenuController:
 
+Player:
+
+ResultOfAttack:
+
+SeaGrid:
+
+SeaGridAdapter:
+
+Ship:
+
+ShipName:
+
+Title:
+
+TitleView:
+
 UtilityFunctions V:
 
 
