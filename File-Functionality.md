@@ -32,11 +32,11 @@ HighScoreController V:
 
 ISeaGrid:
 
-MenuController:
+MenuController T:
 
 Player:
 
-ResultOfAttack:
+ResultOfAttack T:
 
 SeaGrid:
 
@@ -44,11 +44,11 @@ SeaGridAdapter:
 
 Ship:
 
-ShipName:
+ShipName T:
 
-Title:
+Tile:
 
-TitleView:
+TileView T:
 
 UtilityFunctions V:
 
