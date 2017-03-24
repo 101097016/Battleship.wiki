@@ -1,0 +1,9 @@
+Bugs (Name, Description of bug)
+
+James, When you click on an already shot square the shot count increases when it shouldn't.
+
+Jed, When the player loses the, enemy ships occasionally appear other times they don't.
+
+Tim, During the ship selection and placement the ships are placed 3 spots below where the mouse clicks.
+
+Michael, Game temporarily hangs when somebody wins.
