@@ -10,7 +10,7 @@ AiPlayer:
 
 AttackResult T:
 
-BattleShipsGame:
+BattleShipsGame T:
 
 DeploymentController V:
 
@@ -30,7 +30,7 @@ GameState V:
 
 HighScoreController V:
 
-ISeaGrid:
+ISeaGrid T:
 
 MenuController T:
 
