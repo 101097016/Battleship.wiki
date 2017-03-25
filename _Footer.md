@@ -5,5 +5,7 @@
 - Denise Okur (6447031)
 - Jay Kaswan (101403008)
 
-[Trello](https://trello.com/b/t9JBUT0V/swinsoft-t2-2p)
-[Slack](https://swindp1.slack.com/messages/C4KN7U3HS/details/)
+***
+
+- [Trello](https://trello.com/b/t9JBUT0V/swinsoft-t2-2p)
+- [Slack](https://swindp1.slack.com/messages/C4KN7U3HS/details/)
