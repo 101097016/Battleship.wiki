@@ -4,13 +4,14 @@
 
 ## Task assignment
 Michael
-* Toggl team project and invite other
+* Toggl team project and invite others
 * Researching tools to convert vb to c#
 
 Tim
 * Add existing files to GitHub
 
 Denise
+* Create a Trello team and To Do board and invite others
 * Research coding standards
 
 Jed
