@@ -15,7 +15,8 @@
 **DeploymentController:**
 The deployment controller class handles the player’s actions and user input during the ship deployment phase.
 
-**Direction T:**
+**Direction:**
+The direction class defines what direction each ship can be oriented. 
 
 **DiscoveryController:**
 The discovery controller class handles the player’s actions and drawing during the discovery (attacking) phase.
@@ -44,26 +45,37 @@ The game state class holds and enumerator of the various game states. It is call
 **HighScoreController:**
 The High Score Controller class controls the high score table of the game. It handles loading previous scores as well as updating the table with new scores.
 
-**ISeaGrid T:**
+**ISeaGrid:**
+The I Sea Grid class defines the read only interface of a grid which is what each player can see on the grid showing also where they can attack on their opponent’s grid.
 
 **MenuController:**
 The Menu Controller class handles the drawing and interactions with the main menu, game menu and settings menu.
 
 **Player:**
 
-**ResultOfAttack T:**
+**ResultOfAttack:**
+The Result of Attack class defines the names of each result after an attack e.g. Hit or Miss
 
 **SeaGrid:**
 
 **SeaGridAdapter:**
 
-**Ship T:**
+**Ship:**
+The Ship Class define and stores all properties about each ship. Within the class it defines and stores:
+* Ship Name
+* Size of the ship
+* Hits Taken (alive or destroyed)
+* Location (row and column)
+* Direction the ship is facing
 
-**ShipName T:**
+
+**ShipName:**
+The Ship Name class defines each of the ships names assigning them to an integer value relating to the size of each battleship
 
 **Tile:**
 
-**TileView T:**
+**TileView:** 
+The Tile View class defines the values of each individual tile on the battlefield
 
 **UtilityFunctions:**
 The Utility Functions class checks the position of the mouse during gameplay and decides what cell is clicked.
