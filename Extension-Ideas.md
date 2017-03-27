@@ -14,3 +14,7 @@ Have an option to change the theme from the default to a Pirate theme. Completel
 
 ## Jed, Change player pool size
 Increase the number of player to include up to 20 players at once.
+
+***
+
+## Vasin, 
