@@ -1,26 +1,36 @@
-What is the functionality of each file?
+#What is the functionality of each file?
 
-AIHardPlayer:
+**AIHardPlayer:**
 
-AiMediumPlayer:
+**AiMediumPlayer:**
 
-AiOption:
+**AiOption:**
 
-AiPlayer:
+**AiPlayer:**
 
-AttackResult T:
+**AttackResult T:**
 
-BattleShipsGame T:
+**BattleShipsGame T:**
 
-DeploymentController V:
+**DeploymentController:**
+The deployment controller class handles the player’s actions and user input during the ship deployment phase.
 
-Direction T:
+**Direction T:**
 
-DiscoveryController V:
+**DiscoveryController:**
+The discovery controller class handles the player’s actions and drawing during the discovery (attacking) phase.
 
-EndingGameController V:
+**EndingGameController:**
+The ending game controller class handles the interactions of the end of the game.
 
-GameController V:
+**GameController:**
+The game controller class controls the game as a whole.
+The following occurs within the class:
+* Game startup
+* Management of user input
+* Displays current state of game
+* Resets game
+* Listens for game changes and redraws.
 
 GameLogic V:
 
