@@ -1,6 +1,6 @@
 Bugs (Name, Description of bug)
 
-James, When you click on an already shot square the shot count increases when it shouldn't.
+Vasin, When you click on an already shot square the shot count increases when it shouldn't.
 
 Jed, When the player loses the, enemy ships occasionally appear other times they don't.
 
