@@ -1,1 +1,1 @@
-none as of yet
+***SeaGridAdapter*** needs to be reviewed and re documented
