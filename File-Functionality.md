@@ -8,9 +8,11 @@
 
 **AiPlayer:**
 
-**AttackResult T:**
+**AttackResult:**
+The Attack Result class gives the result after a shot has been made. It defines where a shot was made (location) and the result of the attack (hit, miss, destroyed) 
 
-**BattleShipsGame T:**
+**BattleShipsGame:**
+The Battleships Game Class defines how many players there are and adds them, if all ships have been placed in the deployment phase, who’s  turn it is (who is shooting and swapping between players turn) and if checking if the player has been destroyed 
 
 **DeploymentController:**
 The deployment controller class handles the player’s actions and user input during the ship deployment phase.
