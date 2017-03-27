@@ -17,4 +17,11 @@ Increase the number of player to include up to 20 players at once.
 
 ***
 
-## Vasin, 
+## Vasin, Custom Ship Length
+A custom game mode where ship lengths can be varies.
+i.e. A maximum team size pool is set (15) and players can have any combination as long as the total is less than the pool.
+* 5 + 4 + 3 + 2 + 1
+* 5 + 5 + 5
+* 3 + 3 + 3 + 3 + 3
+* 3 + 3 + 3 + 3 + 2 + 1
+* etc.
