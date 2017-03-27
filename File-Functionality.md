@@ -32,34 +32,40 @@ The following occurs within the class:
 * Resets game
 * Listens for game changes and redraws.
 
-GameLogic V:
+**GameLogic:**
+The game logic class is the main loop of the program and handles resource loading and discarding.
 
-GameResources V:
+**GameResources:**
+The game resources class manages the loading of data. I.e. images, fonts, sounds.
 
-GameState V:
+**GameState:**
+The game state class holds and enumerator of the various game states. It is called by the main loop to decide what needs to be drawn.
 
-HighScoreController V:
+**HighScoreController:**
+The High Score Controller class controls the high score table of the game. It handles loading previous scores as well as updating the table with new scores.
 
-ISeaGrid T:
+**ISeaGrid T:**
 
-MenuController T:
+**MenuController:**
+The Menu Controller class handles the drawing and interactions with the main menu, game menu and settings menu.
 
-Player:
+**Player:**
 
-ResultOfAttack T:
+**ResultOfAttack T:**
 
-SeaGrid:
+**SeaGrid:**
 
-SeaGridAdapter:
+**SeaGridAdapter:**
 
-Ship T:
+**Ship T:**
 
-ShipName T:
+**ShipName T:**
 
-Tile:
+**Tile:**
 
-TileView T:
+**TileView T:**
 
-UtilityFunctions V:
+**UtilityFunctions:**
+The Utility Functions class checks the position of the mouse during gameplay and decides what cell is clicked.
 
 
