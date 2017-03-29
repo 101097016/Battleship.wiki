@@ -4,7 +4,8 @@
 * **camelCase** for method arguments and local variables.
 * Use singular names for enums eg. (Red, Green, Blue...)
 * Use predefined type names like string, int and bool instead of system type names like Int16, Single, Uint64 etc.
-* Use nouns or noun phrases to name a class.  
+* Use nouns or noun phrases to name a class. (If we are gong to be using classes)
+* The only abbreviations that should be used are ones that are common like Id, Xml, Ftp etc.  
 
 **Do not** use caps for constants or readonly variables.  
 **Do not** use underscores in identifiers except for prefixing private static variables.  
@@ -16,7 +17,7 @@
 * If continuation lines are not indented automatically, indent them by one tab stop.
 * Add at least one blank line between method definitions and property definitions.
 * Do vertically align the curly brackets.
-* Declare all member variables at the top of the class, with static variables at the very top.
+* Declare all member variables at the top of the class, with static variables at the very top. (If we are going to be using classes)  
 * Use parenthesis to make clauses in an expression apparent:  
     `if ((val1 > val2) && (val1 > val3))`  
     `{`  
