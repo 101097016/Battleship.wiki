@@ -18,10 +18,10 @@
 * Do vertically align the curly brackets.
 * Declare all member variables at the top of the class, with static variables at the very top.
 * Use parenthesis to make clauses in an expression apparent: 
-                if ((val1 > val2) && (val1 > val3))
+                `if ((val1 > val2) && (val1 > val3))
             {
                 // Take appropriate action.
-            }
+            }`
 
 ## Commenting Conventions
 
