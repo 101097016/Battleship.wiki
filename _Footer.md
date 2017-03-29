@@ -7,5 +7,5 @@
 
 ***
 
-- [Trello](https://trello.com/b/QUxQs3o9/tasks-to-do)
-- [Slack](https://swindp1.slack.com/messages/C4KN7U3HS/details/)
+[Trello](https://trello.com/b/QUxQs3o9/tasks-to-do)  
+[Slack](https://swindp1.slack.com/messages/C4KN7U3HS/details/)
