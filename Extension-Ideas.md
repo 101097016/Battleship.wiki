@@ -29,4 +29,4 @@ i.e. A maximum team size pool is set (15) and players can have any combination a
 ***
 
 ## Jay, Display Highscores.
-Top 5 high scores will be saved with the option of user name and can be shown in the starting of each new session.
+Save top 5 high scores with player name and displaying it at the starting of each new session.
