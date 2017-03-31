@@ -24,6 +24,7 @@ report?
 (D2) Who will convert the VB code and fix the compile errors with
 the C# code? This can be shared by several team members.
 * Michael
+* Jed may assist
 * Sunday deadline
 
 (D3) Who is responsible for completing the missing documents?
