@@ -9,3 +9,5 @@ Tim, During the ship selection and placement the ships are placed 3 spots below 
 Michael, Game temporarily hangs when somebody wins.
 
 Denise, splash sound effect kept repeating at one stage when no moves were being made. Still need to look into this to see when this happens.
+
+Jay, Messages at the bottom are incorrect!!
