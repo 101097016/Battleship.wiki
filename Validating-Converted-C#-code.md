@@ -12,27 +12,27 @@ AttackResult:
 
 BattleShipsGame: 
 
-DeploymentController: 
+DeploymentController: KeyTyped incorrect line 44, 49, 53, 58
 
 Direction: 
 
-DiscoveryController: 
+DiscoveryController: KeyTyped KeyCode incorrect line 19 and 63
 
-EndingGameController: 
+EndingGameController: DrawText not working line 21, 25, MouseButton incorrect line 35
 
 GameController: 
 
 GameLogic: 
 
-GameResources: 
+GameResources: DrawBitmapPart incorrect line 187, 210, draw text line incorrect line 212, add image line 245
 
 GameState: 
 
-HighScoreController: 
+HighScoreController: Mouse Clicked incorrect line 146
 
 ISeaGrid: 
 
-MenuController: 
+MenuController: KeyTyped Key code incorrect line 95, draw text incorrect line 188
 
 Player: 
 
@@ -50,4 +50,4 @@ Tile:
 
 TileView: 
 
-UtilityFunctions: 
+UtilityFunctions: Draw Framerate not working line 275 
