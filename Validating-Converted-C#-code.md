@@ -22,7 +22,7 @@ EndingGameController:
 
 GameController: 
 
-GameLogic: 
+GameLogic: Line 8 Open Graphics Window - System.TypeInitializationException has been thrown
 
 GameResources: 
 
@@ -54,7 +54,7 @@ UtilityFunctions:
 
 
 
-## Potential Problems Below: IGNORE for now
+## Potential Problems Below: IGNORE for now was testing another swingame library since program is not working
 
 All Files:
 
