@@ -6,7 +6,7 @@ AiMediumPlayer:
 
 AiOption: 
 
-AiPlayer: 
+AiPlayer: 2 Warnings line 13, 'AIPlayer.Location' overrides Object.Equals(object o) but does not overide Object.GetHashCode(), and 'AIPlayer.Location' defines operator == or operator != but does not override Object.GetHasCode()
 
 AttackResult: 
 
