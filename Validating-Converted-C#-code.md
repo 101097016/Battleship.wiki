@@ -1,6 +1,6 @@
 # Program won't compile or Run currently, so here are all the errors or differences noticed without running the program
 
-All Files: Missing Namespace
+All Files: Possibly Missing Namespace?
 
 AIHardPlayer: 
 
