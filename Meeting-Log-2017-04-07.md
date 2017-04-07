@@ -20,7 +20,14 @@ Lack of communication
 
 ++ Documenting communications at weekly meetings
 
-
+# Decisions
+* Choose people to carry out the following roles:
+Creator of trello backlogs
+Prioritizing and estimating time taken for tasks
+Reviewing code for bugs and extension ideas
 
 # Actions
 * Denise is taking the role of communications advisor
+* Creator of trello backlogs (Denise, Vasin, Tim)
+* Jed is taking the role of prioritizing / estimating time taken for tasks.
+* Reviewing code will be taken on by Michael and Jay.
