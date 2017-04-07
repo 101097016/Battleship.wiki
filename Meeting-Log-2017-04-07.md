@@ -28,6 +28,6 @@ Reviewing code for bugs and extension ideas
 
 # Actions
 * Denise is taking the role of communications advisor
-* Creator of trello backlogs (Denise, Vasin, Tim)
-* Jed is taking the role of prioritizing / estimating time taken for tasks.
+* Creator of trello backlogs (Denise, Vasin, Tim) DUE WEDNESDAY
+* Jed is taking the role of prioritizing / estimating time taken for tasks. DUE FRIDAY
 * Reviewing code will be taken on by Michael and Jay.
