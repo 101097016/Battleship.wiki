@@ -19,3 +19,8 @@ Lack of communication
 * Solution: Possibly have a communications advisory position
 
 ++ Documenting communications at weekly meetings
+
+
+
+# Actions
+* Denise is taking the role of communications advisor
