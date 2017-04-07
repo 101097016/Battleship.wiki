@@ -17,4 +17,5 @@ Code completely converted and running
 Lack of communication
 * Solution: Weekly meeting via slack on Mondays
 * Solution: Possibly have a communications advisory position
-++++++++ Documenting communications at weekly meetings
+
+++ Documenting communications at weekly meetings
