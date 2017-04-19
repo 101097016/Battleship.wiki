@@ -11,8 +11,6 @@ The online meeting did work well because we were able to update everyone on what
 # What didn't work well?
 Having a meeting at a different time/day and online can be a little risky since people would usually be doing something else at this time.
 
-++ Documenting communications at weekly meetings
-
 # Decisions
 * Choose people to carry out the following roles:
 Inserting tasks to do into the trello backlogs
