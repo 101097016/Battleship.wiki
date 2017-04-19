@@ -54,7 +54,12 @@ TileView:
 
 UtilityFunctions:  
 
-
+## Checklist
+* Program Runs
+* The Game is playable 
+* The Game can be finished and started again
+* The original bugs still exist
+* Is there any new bugs or errors that exist
 
 ## Potential Problems Below: IGNORE for now was testing another swingame library since program is not working
 
