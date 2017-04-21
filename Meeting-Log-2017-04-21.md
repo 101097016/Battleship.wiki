@@ -1,1 +1,8 @@
-werwewerwerwe
+#Tasks completed in week 7 + break
+
+Bugs fixed
+* Bug 7
+
+Weekly Meetings via Slack
+* 10/04, 30min
+* 18/04, 30min
