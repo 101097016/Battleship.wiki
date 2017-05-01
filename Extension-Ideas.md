@@ -30,7 +30,8 @@ i.e. A maximum team size pool is set (15) and players can have any combination a
 
 ***
 
-## Jay, Display Highscores.
+## Jay, Display Highscores
 Save top 5 high scores with player name and displaying it at the starting of each new session.
 
-## Jay,Different types of Ships.
+## Jay, Insance Level.
+Option of choosing Easy, Difficulty, Hard and Insane Level.
