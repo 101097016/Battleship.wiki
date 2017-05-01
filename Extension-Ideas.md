@@ -36,5 +36,5 @@ Save top 5 high scores with player name and displaying it at the starting of eac
 ## Jay, Insance Level.
 Option of choosing Easy, Difficulty, Hard and Insane Level.
 
-##Jay, Adding Back Button
+## Jay, Adding Back Button
 While plotting the ships or during the playing game, a back button to go to first page where player chooses  difficulty level and themes.
