@@ -13,6 +13,7 @@ Tasks to be completed:
 * Bug 6 - Denise
 * Bug 7 - Michael
 * Bug 8 - Tim
+* Bug 11 - Jay
 
 Decisions made
 * team report to be completed by Denise
